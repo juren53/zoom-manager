@@ -1,0 +1,8 @@
+# PyQt6 Zoom Manager Requirements
+
+# Core dependency - PyQt6 for GUI functionality
+PyQt6>=6.0.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# pytest-qt>=4.0.0
